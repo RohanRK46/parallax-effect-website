@@ -1,0 +1,258 @@
+/* ==================== GOOGLE FONTS ==================== */
+@import url('https://fonts.googleapis.com/css2?family=Bungee&family=Encode+Sans:wght@100..900&family=Oswald:wght@200..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap');
+
+
+/* ==================== GLOBAL RESET ==================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Encode Sans", sans-serif;
+}
+
+body {
+    background-color: #c1c4c8;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+
+/* ==================== HEADER SECTION ==================== */
+header {
+    margin: 0;
+    padding: 0;
+    position: sticky;
+    top: 0;
+    z-index: 9999;
+}
+
+
+/* ==================== LOGO SECTION ==================== */
+.logo img {
+    position: absolute;
+    top: 10px;
+    left: 3px;
+    height: 75px;
+    width: 280px;
+    z-index: 100;
+}
+
+
+/* ==================== NAVBAR SECTION ==================== */
+.navbar {
+    position: sticky;
+    top: 0;
+    display: flex;
+    height: 85px;
+    width: 100%;
+    padding: 4px;
+    justify-content: right;
+    background-color: #f5f6f7;
+    z-index: 1;
+}
+
+.navbar ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    align-items: center;
+}
+
+.navbar ul li {
+    position: relative;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 400;
+    color: black;
+}
+
+
+/* ==================== NAV BUTTON ==================== */
+#navbutton {
+    display: inline-block;
+    width: 140px;
+    height: 45px;
+    background-color: rgba(49, 26, 139, 0.808);
+    color: white;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+}
+
+
+/* ==================== DROPDOWN MENU ==================== */
+.dropdownsolution {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 180px;
+    background-color: #f5f6f7;
+    justify-content: center;
+    z-index: 999;
+}
+
+.dropdownsolution ul {
+    display: inline-block;
+    justify-content: center;
+}
+
+.dropdownsolution ul li {
+    width: 180px;
+    padding: 10px;
+    gap: 15px;
+}
+
+/* dropdown hover trigger */
+.navbar ul li:hover .dropdownsolution {
+    display: block;
+    background-color: #f5f6f7;
+}
+
+
+/* ==================== PARALLAX SECTION ==================== */
+.parallex {
+    position: relative;
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+}
+
+/* all parallax images */
+.parallex img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    pointer-events: none;
+}
+
+
+/* ==================== PARALLAX IMAGES ==================== */
+#nature {
+    position: absolute;
+    height: 840px;
+    width: 1520px;
+    top: -210px;
+    left: -150px;
+    z-index: 1;
+}
+
+#hospital {
+    position: absolute;
+    top: -25px;
+    left: 250px;
+    height: 750px;
+    width: 800px;
+    z-index: 2;
+}
+
+#doctor {
+    position: absolute;
+    height: 380px;
+    width: 630px;
+    left: 350px;
+    top: 255px;
+    z-index: 3;
+}
+
+#right {
+    position: absolute;
+    height: 660px;
+    width: 652px;
+    left: 612px;
+    top: -20px;
+    z-index: 4;
+}
+
+#left {
+    position: absolute;
+    height: 800px;
+    width: 1100px;
+    left: 0px;
+    top: -160px;
+    z-index: 5;
+}
+
+
+/* ==================== PARALLAX TEXT ==================== */
+#company {
+    position: absolute;
+    left: 400px;
+    top: 150px;
+    font-size: 3em;
+    z-index: 6;
+    color: rgba(49, 26, 139, 0.808);
+}
+
+
+/* ==================== VIDEO SECTION ==================== */
+.video {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    z-index: 10;
+}
+
+.video video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: relative;
+    top: 0;
+}
+
+
+/* ==================== ABOUT COMPANY SECTION ==================== */
+.aboutcompany {
+    padding: 10px;
+    font-size: 1.3em;
+    color: white;
+    position: relative;
+    z-index: 20;
+}
+
+
+/* ==================== ABOUT TEXT CONTENT ==================== */
+.aboutcompany h1 {
+    position: relative;
+    top: -500px;
+    left: 100px;
+}
+
+.aboutcompany h2 {
+    position: relative;
+    top: -495px;
+    left: 100px;
+    font-size: 20px;
+}
+
+.aboutcompany p {
+    position: relative;
+    top: -520px;
+    left: 100px;
+    font-size: 20px;
+}
+
+
+/* ==================== HR LINE ==================== */
+.aboutcompany hr {
+    position: relative;
+    top: 10px;
+    height: 3px;
+    width: 100px;
+    background-color: #413672;
+    border: none;
+}
+
+
+/* ==================== TICK ICON COLOR ==================== */
+.aboutcompany p .tick {
+    color: orange;
+    gap: 100px;
+}
